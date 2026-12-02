@@ -10,6 +10,7 @@
 
 ## 專案內容
 
+- [實驗說明](docs/gravity-experiment.md)：相對重力測量原理、實驗目的、野外步驟、資料整理與品質檢核
 - [儀器介紹](docs/instrument.md)：依照片可辨識的儀器資訊與用途
 - [相對重力迴圈量測](docs/loop-survey.md)：迴圈量測概念、流程與品質檢核
 - [資料說明](data/README.md)：後續量測資料整理方式
